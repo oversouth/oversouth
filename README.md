@@ -1,6 +1,10 @@
-# hey im Pavel Zaikin
-## My tech stack:
+# Hi, I'm Pavel Zaikin
+
+## Skills
+
 - Git
-- Python
 - Arduino C
-- Linux & Nix
+- Python
+- Rust
+- Nix
+- Linux
